@@ -1,4 +1,4 @@
-﻿# Hi, I'm Rizqi 👋
+# Hi, I'm Rizqi 👋
 
 **Full-Stack Developer & Roblox Developer** based in Bali, Indonesia (UTC+8), open to remote work with US and Australian teams.
 
@@ -58,7 +58,7 @@ A Windows desktop app and Roblox Studio plugin that help creators manage their g
 
 **YouTube production pipeline** (with a partner). A multi-agent workflow that takes a video from research to script, voiceover, visuals, render, upload and scheduling. My partner built the first framework. I turned it into daily production: **7 channels and 74 videos published**, about an hour from brief to a scheduled upload.
 
-**Cross-platform publishing.** Automatic cross-posting to Instagram, Facebook and Threads, plus an affiliate pipeline for Threads and TikTok that researches products, drafts posts for approval and publishes on a schedule with rate limits.
+**Cross-platform publishing.** Meta Graph API integrations that publish Reels to Instagram and Facebook and posts to Threads, with token refresh, rate-limit handling and upload status polling. Plus an affiliate pipeline for Threads and TikTok that researches products, drafts posts for approval and publishes on a schedule.
 
 `Python` `ffmpeg` `YouTube Data API` `Meta Graph API` `TikTok API` `LLM agents`
 
