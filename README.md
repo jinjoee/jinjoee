@@ -3,7 +3,7 @@
 **AI-Native Full-Stack Developer** based in Bali, Indonesia (UTC+8), open to remote work with US and Australian teams.
 
 I build and run production systems end to end: architecture, data model, deployment and day-to-day operation.
-I work AI-first. Coding agents write most of the code, and I own the design, review it, test it and keep it running in production.
+I use AI-assisted development (Claude Code, Codex) in my workflow. Every change is reviewed and tested before it reaches production.
 Before tech I spent 9 years in operations and procurement, so I build for how a business actually works.
 
 📫 rizky.subin@gmail.com
