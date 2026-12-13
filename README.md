@@ -1,10 +1,10 @@
 ﻿# Hi, I'm Rizqi 👋
 
-**AI-Native Full-Stack Developer** based in Bali, Indonesia (UTC+8), open to remote work with US and Australian teams.
+**Full-Stack Developer & Roblox Developer** based in Bali, Indonesia (UTC+8), open to remote work with US and Australian teams.
 
-I build and run production systems end to end: architecture, data model, deployment and day-to-day operation.
-I use AI-assisted development (Claude Code, Codex) in my workflow. Every change is reviewed and tested before it reaches production.
-Before tech I spent 9 years in operations and procurement, so I build for how a business actually works.
+I design, ship and operate production systems for real businesses: architecture, data model, deployment and day-to-day operation.
+I use AI-assisted development (Claude Code, Codex) in my workflow, and every change is reviewed and tested before it reaches production.
+Before software I spent nine years running operations and purchasing, so I build around how a business actually runs.
 
 📫 rizky.subin@gmail.com
 
@@ -12,61 +12,66 @@ Before tech I spent 9 years in operations and procurement, so I build for how a 
 
 ## 🚀 Featured work
 
-> Most of my work is private: either client code or my own commercial product.
-> Below is what each one does and how it is built. Demos are available on request.
+> Most of my work is private: client code, my own commercial products, or private games.
+> Below is what each project does and how it's built. Demos are available on request.
 
-### 🏋️ Future Playground Gym: gym management system (client project)
+### 🏋️ Future Playground Gym: gym management platform (client project)
 **Live:** [futureplayground.id](https://futureplayground.id)
 
-A paid client project that replaced the gym's previous SaaS subscription. It now runs the business every day.
+A paid client project that replaced the gym's previous SaaS tool. It now runs the business every day and manages about 130 members.
 
-- **Three apps on one API:** admin back office, staff/cashier point-of-sale, and a member self-service portal
-- **16 business modules:** memberships, check-in, classes, personal-trainer packages, shop/POS, PDF invoices, expenses, promotions, referrals, membership freezes and reporting
-- Deployed on a Linux server with scripted deploys and automated nightly backups
-- Delivered in about 7 weeks
+- **Three apps on one API:** admin back office, front-desk point-of-sale, and a member self-service portal
+- **16 business modules:** memberships, check-in, classes, personal-trainer packages, POS, PDF invoices, expenses, promotions, referrals and reporting
+- Shipped in 7 weeks (380+ commits) with about 600 backend tests
+- Runs on a Linux server with scripted deploys and nightly backups
 
-PLaravel 12P PPHP 8P PVue 3P PPiniaP PMySQLP PCaddyP PPestP
+`Laravel 12` `PHP 8` `Vue 3` `Pinia` `MariaDB` `Pest` `Vitest`
 
 ---
 
 ### 🧰 AssetDesk: desktop tool for Roblox creators (my product)
 **Live:** [assetdesk.dev](https://assetdesk.dev)
 
-A Windows desktop app and Roblox Studio plugin that help creators manage their game assets. The product also includes accounts, licensing, payments and a Discord community.
+A Windows desktop app and Roblox Studio plugin that help creators manage their game assets, with accounts, licensing, payments and a Discord community.
 
 - Desktop app in **Rust + Tauri**, connected to a Roblox Studio plugin
-- **Node.js backend:** Discord login, accounts, short-lived signed licence tickets, shop, referrals and an admin panel
+- **Node.js backend:** Discord sign-in, accounts, signed licence tickets, shop, referrals and an admin panel
 - **Payments:** local (QRIS / e-wallet) and international (card / PayPal), with webhooks that activate licences automatically
-- Website on **Cloudflare Workers**, with installers and signed auto-updates delivered from Cloudflare R2
-- Covered by an automated test suite
+- Signed auto-updates delivered from Cloudflare R2. The app rejects any build it can't verify.
+- Load-tested at 300 clients and 100 concurrent downloads
 
-PRustP PTauriP PNode.jsP PSQLiteP PCloudflare WorkersP PR2P PDiscord APIP
+`Rust` `Tauri` `Node.js` `SQLite` `Cloudflare Workers` `R2` `Discord API`
 
 ---
 
-### 🤖 AI agent systems
+### 🎮 Roblox development
 
-**YouTube production pipeline** (with a partner). A multi-agent workflow that takes a video from research to script, voiceover, visuals, render, upload and scheduling. My partner built the first version of the framework. I turned it into a daily production system: a faster render engine, lower AI costs, scheduled auto mode and cross-posting to Instagram, Facebook and Threads. It runs several faceless channels.
-PPythonP PffmpegP PYouTube Data APIP PTTS / STTP PLLM agentsP
+- Built games across genres (fishing and collection sims, a fantasy roleplay RPG, a hero-summoner and a battleground) that reached **10M+ total visits** and earned **1M+ Robux**
+- Sold **$10K+** of games and reusable systems, including 12 UI and gameplay kits (admin panel, HUD, limited-item shop, skill tree, donation leaderboard, gacha roll)
+- Built an AI agent studio that works inside Roblox Studio to build, rebuild and audit 25+ places, with backups before every change, one writer at a time, and a server-authoritative economy
 
-**Agentic Roblox studio.** AI agents that build, rebuild and audit Roblox games directly in Roblox Studio. Every change has a backup first, only one agent can write at a time, and game economy logic stays on the server.
-PLuauP PRoblox StudioP PMCPP PPythonP
+`Luau` `Roblox Studio` `Roblox Open Cloud` `MCP` `Python`
 
-**Affiliate automation.** A pipeline that researches products, drafts posts for approval, schedules publishing and reports commissions.
-PPythonP PPlatform APIsP
+---
+
+### 🤖 AI & social media automation
+
+**YouTube production pipeline** (with a partner). A multi-agent workflow that takes a video from research to script, voiceover, visuals, render, upload and scheduling. My partner built the first framework. I turned it into daily production: **7 channels and 74 videos published**, about an hour from brief to a scheduled upload.
+
+**Cross-platform publishing.** Automatic cross-posting to Instagram, Facebook and Threads, plus an affiliate pipeline for Threads and TikTok that researches products, drafts posts for approval and publishes on a schedule with rate limits.
+
+`Python` `ffmpeg` `YouTube Data API` `Meta Graph API` `TikTok API` `LLM agents`
 
 ---
 
 ## 🛠️ Tech I work with
 
-**Backend:** PHP / Laravel · Node.js · Rust · Python · MySQL · SQLite
-**Frontend:** Vue 3 · Vite · Tauri
-**Infra:** Linux · Caddy · Cloudflare (Workers, R2, DNS) · systemd
-**AI:** Claude Code · Codex · multi-agent orchestration · MCP · human-in-the-loop design
-**Game dev:** Roblox Studio · Luau
+**Backend:** PHP / Laravel · Node.js · Rust · Python · MariaDB / MySQL · SQLite
+**Frontend:** Vue 3 · Vite · Pinia · Tauri
+**Infra:** Linux · Caddy · Cloudflare (Workers, R2, DNS) · Git
+**Game dev:** Roblox Studio · Luau · Roblox Open Cloud
+**AI:** Claude Code · Codex · multi-agent pipelines · MCP
 
 ## 💬 Open to
 
-Remote full-stack, AI automation or product engineering roles, and freelance builds.
-
-
+Remote full-stack, Roblox, AI automation or product engineering roles, and freelance builds.
